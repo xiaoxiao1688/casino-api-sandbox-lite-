@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "casino-api"
+version = "0.1.0"
+description = ""
+authors = ["barbaracalderon <bcalderoni.ti@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.111.0"
+pydantic = "^2.7.4"
+psycopg2-binary = "^2.9.9"
+sqlalchemy = "^2.0.30"
+asyncpg = "^0.29.0"
+pytest = "^8.2.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
